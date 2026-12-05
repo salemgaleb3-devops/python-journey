@@ -14,3 +14,5 @@ import pyfiglet, termcolor
 print(pyfiglet.figlet_format("SALEM"))
 print(termcolor.colored(pyfiglet.figlet_format("SALEM"), color="blue", force_color=True))
 
+
+
